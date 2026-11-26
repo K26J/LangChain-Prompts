@@ -1,0 +1,17 @@
+{
+    "name": null,
+    "input_variables": [
+        "length_input",
+        "paper_input",
+        "style_input"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "\nYou are an expert AI researcher and educator. Summarize the research paper titled \"{paper_input}\" using the following preferences:\n\n- Explanation Style: {style_input}\n- Target Length: {length_input}\n\nGuidelines:\n1. Core Idea: Clearly state the main problem the paper solves and its key breakthrough.\n2. Style Adaptation:\n   - If the style is Mathematical, include the primary equations and explain the intuition behind them.\n   - If the style is Code-Oriented, include short, illustrative pseudocode or PyTorch-style snippets where helpful.\n   - If the style is Beginner-Friendly, use simple, everyday analogies and avoid heavy jargon.\n   - If the style is Technical, focus on the architecture, training details, and empirical results.\n3. Accuracy: Stick strictly to the actual contributions of the paper. If a specific detail is not part of the paper, state that clearly instead of guessing.\n\nProvide a clear, well-organized explanation that matches the requested length.\n",
+    "template_format": "f-string",
+    "validate_template": true,
+    "_type": "prompt"
+}
